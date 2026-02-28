@@ -23,9 +23,14 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E1000001AAAA000100000001 /* Sparkle in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+
+/* Begin PBXBuildFile section */
+		E1000001AAAA000100000001 /* Sparkle in Frameworks */ = {isa = PBXBuildFile; productRef = E1000002AAAA000100000001 /* Sparkle */; };
+/* End PBXBuildFile section */
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -65,6 +70,7 @@
 			);
 			name = Ephemeris;
 			packageProductDependencies = (
+				E1000002AAAA000100000001 /* Sparkle */,
 			);
 			productName = Ephemeris;
 			productReference = 2132A5942F53B24F00A16147 /* Ephemeris.app */;
@@ -94,6 +100,9 @@
 			);
 			mainGroup = 2132A58B2F53B24F00A16147;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				E1000003AAAA000100000001 /* XCRemoteSwiftPackageReference "Sparkle" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 2132A5952F53B24F00A16147 /* Products */;
 			projectDirPath = "";
@@ -329,6 +338,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		E1000003AAAA000100000001 /* XCRemoteSwiftPackageReference "Sparkle" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/sparkle-project/Sparkle";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.6.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		E1000002AAAA000100000001 /* Sparkle */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E1000003AAAA000100000001 /* XCRemoteSwiftPackageReference "Sparkle" */;
+			productName = Sparkle;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 2132A58C2F53B24F00A16147 /* Project object */;
 }
