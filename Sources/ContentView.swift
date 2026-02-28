@@ -1,21 +1,11 @@
-//
-//  ContentView.swift
-//  Ephemeris
-//
-//  Created by Avish Jha on 2/28/26.
-//
-
 import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
+        Text(String(localized: "Ephemeris"))
+            .font(.title2)
+            .padding()
+            .frame(width: 320)
     }
 }
 

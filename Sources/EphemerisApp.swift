@@ -1,17 +1,16 @@
-//
-//  EphemerisApp.swift
-//  Ephemeris
-//
-//  Created by Avish Jha on 2/28/26.
-//
-
 import SwiftUI
 
 @main
 struct EphemerisApp: App {
     var body: some Scene {
-        WindowGroup {
+        MenuBarExtra {
             ContentView()
+        } label: {
+            Label(
+                String(localized: "Ephemeris"),
+                systemImage: "globe"
+            )
         }
+        .menuBarExtraStyle(.window)
     }
 }
