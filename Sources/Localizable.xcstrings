@@ -1,0 +1,18 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "Ephemeris" : {
+      "comment" : "App name used in menu bar label",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ephemeris"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}
